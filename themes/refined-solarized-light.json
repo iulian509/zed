@@ -1,0 +1,147 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Refined Solarized",
+  "author": "Iulian Vasile Baba",
+  "themes": [
+    {
+      "name": "Refined Solarized Light",
+      "appearance": "light",
+      "style": {
+        "accent": "#b58900",
+
+        "background": "#fdf6e3",
+        "foreground": "#657b83",
+        "text": "#657b83",
+        "text.muted": "#93a1a1",
+        "text.placeholder": "#93a1a1",
+        "text.disabled": "#93a1a1",
+        "text.accent": "#b58900",
+
+        "border": "#eee8d5",
+        "border.variant": "#d3cbb7",
+        "border.focused": "#b58900",
+
+        "elevated_surface.background": "#fcf7e8",
+        "surface.background": "#eee8d5",
+
+        "element.background": "#f5ebd4",
+        "element.hover": "#e6dcc4",
+        "element.active": "#b5890022",
+        "element.selected": "#efe6d2",
+
+        "drop_target.background": "#b5890022",
+
+        "editor.background": "#fdf6e3",
+        "editor.foreground": "#657b83",
+        "editor.gutter.background": "#fdf6e3",
+        "editor.line_number": "#93a1a1",
+        "editor.active_line_number": "#586e75",
+        "editor.active_line.background": "#eee8d580",
+        "editor.selection.background": "#eee8d5",
+        "editor.wrap_guide": "#eee8d5",
+
+        "tab.active_background": "#fdf6e3",
+        "tab.active_border": "#cb4b16",
+        "tab.inactive_background": "#eee8d5",
+        "tab_bar.background": "#eee8d5",
+
+        "panel.background": "#eee8d5",
+        "panel.focused_border": "#93a1a1",
+        "project_panel.background": "#eee8d5",
+
+        "status_bar.background": "#eee8d5",
+        "title_bar.background": "#eee8d5",
+        "toolbar.background": "#fdf6e3",
+
+        "scrollbar.thumb.background": "#93a1a144",
+        "scrollbar.thumb.hover_background": "#93a1a188",
+
+        "button.background": "#f5ebd4",
+        "button.foreground": "#657b83",
+        "button.hover_background": "#e9dfc6",
+        "button.active_background": "#dfd5bc",
+        "button.border": "#d3cbb7",
+
+        "button.primary.background": "#eee8d5",
+        "button.primary.foreground": "#586e75",
+        "button.primary.hover_background": "#e4dcc7",
+        "button.primary.active_background": "#d8cfb8",
+        "button.primary.border": "#c8bea7",
+
+        "text_input.background": "#fdf6e3",
+        "text_input.border": "#eee8d5",
+        "text_input.focus_border": "#93a1a1",
+
+        "warning.text": "#b58900",
+        "warning.background": "#fdf6e3",
+        "warning.border": "#b58900",
+
+        "info": "#657b83",
+        "info.background": "#eee8d5",
+        "info.border": "#d3cbb7",
+
+        "syntax": {
+          "comment": {
+            "color": "#93a1a1",
+            "font_style": "italic"
+          },
+          "string": {
+            "color": "#859900"
+          },
+          "number": {
+            "color": "#cb4b16"
+          },
+          "constant": {
+            "color": "#cb4b16"
+          },
+          "boolean": {
+            "color": "#cb4b16"
+          },
+          "keyword": {
+            "color": "#6c71c4"
+          },
+          "operator": {
+            "color": "#2aa198"
+          },
+          "function": {
+            "color": "#268bd2"
+          },
+          "type": {
+            "color": "#b58900"
+          },
+          "class": {
+            "color": "#b58900"
+          },
+          "variable": {
+            "color": "#657b83"
+          },
+          "property": {
+            "color": "#268bd2"
+          },
+          "tag": {
+            "color": "#dc322f"
+          },
+          "attribute": {
+            "color": "#6c71c4"
+          },
+          "punctuation": {
+            "color": "#2aa198"
+          },
+          "invalid": {
+            "color": "#dc322f"
+          },
+          "heading": {
+            "color": "#dc322f",
+            "font_weight": 700
+          },
+          "link_text": {
+            "color": "#268bd2"
+          },
+          "link_uri": {
+            "color": "#6c71c4"
+          }
+        }
+      }
+    }
+  ]
+}
